@@ -1248,6 +1248,7 @@ ul, ol {
 .form-group {
   display: flex;
   flex-direction: column;
+  min-width: 0;
 }
 
 .form-group-full {
@@ -1280,6 +1281,24 @@ ul, ol {
   color: var(--color-charcoal);
   font-size: 0.95rem;
   transition: border-color var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast);
+}
+
+input[type='date'].form-control {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 46px;
+  display: block;
+  line-height: 1.4;
+  text-align: left;
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+}
+
+input[type='date'].form-control::-webkit-date-and-time-value {
+  text-align: left;
+  min-height: 1.4em;
 }
 
 .form-control::placeholder {
